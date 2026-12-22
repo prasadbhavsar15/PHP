@@ -2,7 +2,7 @@
 
 A collection of standalone PHP exercises covering beginner language concepts and small web examples. The files are individual examples rather than one application.
 
-## Topics represented
+## Topics Covered
 
 - Variables, functions, loops, and arrays
 - Classes, objects, constructors, and inheritance
@@ -10,7 +10,7 @@ A collection of standalone PHP exercises covering beginner language concepts and
 - Form handling and validation
 - Basic image and shape examples
 
-## Run
+## Run an Example
 
 Install PHP 8 or another compatible PHP version, clone the repository, then run a CLI example from the repository directory:
 
